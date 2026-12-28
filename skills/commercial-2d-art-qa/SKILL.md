@@ -5,8 +5,6 @@ description: Direct and QA commercial 2D game art, UI kits, covers, and 9:16 vis
 
 # 去 AI 味商业 2D 美术定标与视觉质检 Skill
 
-> **通用导入说明**：适用于 Cursor / Codex / ChatGPT / Gemini / Grok 及任意通用 AI 助手。放入项目的 Skills / Instructions 目录，或直接粘贴全文到对话开头即可使用。
-
 ## 一、适用场景与前置输入
 
 - **适用场景**：竖屏小游戏 UI/地图/角色定标、科普短视频分镜与双比例封面、透明组件母版库制作与交付前肉眼质检。
