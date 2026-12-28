@@ -5,8 +5,6 @@ description: Prepare truthful, zero-ambiguity review packages and interactive de
 
 # 交互式交付验收与防返工质检 Skill
 
-> **通用导入说明**：适用于 Cursor / Codex / ChatGPT / Gemini / Grok 及任意通用 AI 助手。放入项目的 Skills / Instructions 目录，或直接粘贴全文到对话开头即可使用。
-
 ## 一、适用场景
 
 任何跨部门成品（视频、互动小站、游戏版本、美术定标图、短剧样片、网站模块）在呈报决策人验收前的打包、状态标注与防返工核验。
