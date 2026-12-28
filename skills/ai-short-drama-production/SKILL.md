@@ -5,8 +5,6 @@ description: Plan, script, produce, and review high-craft 9:16 AI realistic shor
 
 # AI 真人感短剧工业化制作 Skill
 
-> **通用导入说明**：适用于 Cursor / Codex / ChatGPT / Gemini / Grok 及任意通用 AI 助手。将本文件放入项目的 Skills / Instructions 目录，或在对话开头直接粘贴全文即可立即启用。
-
 ## 一、适用场景与前置输入
 
 - **适用场景**：9:16 竖屏 AI 真人感短剧（1080×1920）的立项合规评估、全季剧本打磨、分镜工单拆解、视觉资产锁定、声画同步制作与终审质检。
