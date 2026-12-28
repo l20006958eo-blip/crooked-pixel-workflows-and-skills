@@ -27,7 +27,7 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 
 ## 目录结构
 
-- `skills/` — 6 个经过实战验证的跨 AI 通用 Skill 技能包
+- `skills/` — 7 个经过实战验证的跨 AI 通用 Skill 技能包
 - `global-rules/` — 6 套跨 AI 通用全局规则模板（含 Poteto 风格工程协作全局规则）
 
 ## 已校验 Skill 一览
@@ -40,6 +40,7 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 | [`douyin-minisite-multiplay-builder`](./skills/douyin-minisite-multiplay-builder/SKILL.md) | 动态轮换找隐患/调参实验/顺序拆弹/限时快判 4 类轻量玩法，强制零外链同源离线包、100% 重玩复位与移动端 QA 门禁。 |
 | [`interactive-review-and-delivery-gate`](./skills/interactive-review-and-delivery-gate/SKILL.md) | 严格区分概念稿/隔离演示/正式实装/模拟测试/真机验证/线上生效六种状态，用真实成品和可核验证据杜绝假验收。 |
 | [`continuous-learning-and-asset-distillation`](./skills/continuous-learning-and-asset-distillation/SKILL.md) | 反应付式学习闭环：将行业调研与开源工具链强制转化为可复用脚本、模板、门禁与 Skill，并直接反哺下一轮成品。 |
+| [`vertical-drama-180-axis-storyboarding`](./skills/vertical-drama-180-axis-storyboarding/SKILL.md) | 9:16 竖屏短剧工业化分镜标准：锁死空间平面轴线、10/28/62 景别节奏与防闭嘴/防多指/防乱码低返工提示词工程。 |
 
 ## 已校验全局规则一览
 
@@ -53,4 +54,4 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 | [`global-rule-hongguo-drama-production.md`](./global-rules/global-rule-hongguo-drama-production.md) | 锁定仿真人对话剧 ≤10% 旁白红线、避开同质化禁区、先定全季剧本再开拍、严守 180° 空间轴线与首集小字人物简介。 |
 
 ---
-*最后同步校验时间：2026-12-28 12:41 UTC+8*
+*最后同步校验时间：2026-12-28 12:52 UTC+8*
