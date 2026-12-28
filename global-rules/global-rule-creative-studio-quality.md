@@ -1,4 +1,4 @@
-# 全司最高出品、真实性与持续沉淀全局规则
+# 通用最高出品、真实性与持续沉淀全局规则
 
 > **通用导入说明**：适用于 Cursor Rules、Codex AGENTS.md、ChatGPT Custom Instructions、Gemini Gems、Grok 系统提示词及任意通用 AI 助手。直接复制全文放入系统规则即可生效。
 
