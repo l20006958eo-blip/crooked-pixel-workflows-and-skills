@@ -5,8 +5,6 @@ description: Produce high-retention 45-second Douyin science short videos with 9
 
 # 抖音 45 秒科普短视频全流程制作 Skill
 
-> **通用导入说明**：适用于 Cursor / Codex / ChatGPT / Gemini / Grok 及任意通用 AI 助手。放入项目的 Skills / Instructions 目录，或直接粘贴全文到对话开头即可使用。
-
 ## 一、适用场景与前置输入
 
 - **适用场景**：45 秒动画/图文科普短视频的选题排期、脚本撰写、科学事实终审、动效分镜、双比例封面制作、发布自检与数据复盘归因。
