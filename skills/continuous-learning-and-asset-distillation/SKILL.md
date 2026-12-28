@@ -5,8 +5,6 @@ description: Turn industry research, open-source discovery, and project postmort
 
 # 持续学习、实战沉淀与可复用资产入库 Skill
 
-> **通用导入说明**：适用于 Cursor / Codex / ChatGPT / Gemini / Grok 及任意通用 AI 助手。放入项目的 Skills / Instructions 目录，或直接粘贴全文到对话开头即可使用。
-
 ## 一、适用场景
 
 团队在完成一轮开发、复盘或外部行业/开源工具调研后，需要将经验转化为可立即复用的模板、脚本、质检门禁、Skill 或全局规则，并自动滚入下一轮迭代。
