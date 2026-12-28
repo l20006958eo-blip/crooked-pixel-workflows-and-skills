@@ -5,8 +5,6 @@ description: Build and QA lightweight 9:16 interactive HTML5 mini-sites and Douy
 
 # 抖音多元玩法互动小站研发与质检 Skill
 
-> **通用导入说明**：适用于 Cursor / Codex / ChatGPT / Gemini / Grok 及任意通用 AI 助手。放入项目的 Skills / Instructions 目录，或直接粘贴全文到对话开头即可使用。
-
 ## 一、适用场景与前置输入
 
 - **适用场景**：开发与视频 1:1 配套的 9:16 竖屏轻量互动小站或抖音小游戏（HTML5 离线包），支持动态轮换玩法，拒绝长期固化单一问答模板。
