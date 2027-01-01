@@ -27,7 +27,7 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 
 ## 目录结构
 
-- `skills/` — 9 个经过实战验证或严审筛选的跨 AI 通用 Skill 技能包
+- `skills/` — 11 个经过实战验证或严审筛选的跨 AI 通用 Skill 技能包
 - `global-rules/` — 6 套跨 AI 通用全局规则模板（含 Poteto 风格工程协作全局规则）
 
 ## 已校验 Skill 一览
@@ -43,6 +43,8 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 | [`vertical-drama-180-axis-storyboarding`](./skills/vertical-drama-180-axis-storyboarding/SKILL.md) | 9:16 竖屏短剧工业化分镜标准：锁死空间平面轴线、10/28/62 景别节奏与防闭嘴/防多指/防乱码低返工提示词工程。 |
 | [`ai-3d-character-concept-to-engine`](./skills/ai-3d-character-concept-to-engine/SKILL.md) | AI 3D 人物从原画到引擎实机的七步全流程：分层原画、图像转 3D 与 PBR、重拓扑、绑骨与权重传递、布料与毛发、引擎组装及 60fps 实机质检，附精选工具与 MCP 清单。 |
 | [`game-level-art-pcg-workflow`](./skills/game-level-art-pcg-workflow/SKILL.md) | 游戏场景搭建与地编（Level Art / PCG）通用工作流：白盒到精模替换闭环、程序化地貌与建筑导入规范、PBR 材质与光照批量质检，附 UE / Unity / Blender P0 工具清单与协议避坑提醒。 |
+| [`cocos-minigame-production-and-hit-ops`](./skills/cocos-minigame-production-and-hit-ops/SKILL.md) | Cocos Creator 微信/抖音小游戏全链路：首包瘦身与分包调优、IAA 广告合规与留存诊断、直玩/发行人/买量起量复盘，附 P0 工具与高危避坑清单。 |
+| [`douyin-minisite-dev-and-viral-ops`](./skills/douyin-minisite-dev-and-viral-ops/SKILL.md) | 抖音小站 9:16 竖屏实时互动微游戏开发与爆款运营：首屏秒开、竖屏/宽屏绝对居中、审核合规红线、进入/停留/互动/分享复盘与精选工具模板。 |
 
 ## 已校验全局规则一览
 
