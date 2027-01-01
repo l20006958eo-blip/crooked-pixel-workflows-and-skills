@@ -27,7 +27,7 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 
 ## 目录结构
 
-- `skills/` — 7 个经过实战验证的跨 AI 通用 Skill 技能包
+- `skills/` — 9 个经过实战验证或严审筛选的跨 AI 通用 Skill 技能包
 - `global-rules/` — 6 套跨 AI 通用全局规则模板（含 Poteto 风格工程协作全局规则）
 
 ## 已校验 Skill 一览
@@ -41,6 +41,8 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 | [`interactive-review-and-delivery-gate`](./skills/interactive-review-and-delivery-gate/SKILL.md) | 严格区分概念稿/隔离演示/正式实装/模拟测试/真机验证/线上生效六种状态，用真实成品和可核验证据杜绝假验收。 |
 | [`continuous-learning-and-asset-distillation`](./skills/continuous-learning-and-asset-distillation/SKILL.md) | 反应付式学习闭环：将行业调研与开源工具链强制转化为可复用脚本、模板、门禁与 Skill，并直接反哺下一轮成品。 |
 | [`vertical-drama-180-axis-storyboarding`](./skills/vertical-drama-180-axis-storyboarding/SKILL.md) | 9:16 竖屏短剧工业化分镜标准：锁死空间平面轴线、10/28/62 景别节奏与防闭嘴/防多指/防乱码低返工提示词工程。 |
+| [`ai-3d-character-concept-to-engine`](./skills/ai-3d-character-concept-to-engine/SKILL.md) | AI 3D 人物从原画到引擎实机的七步全流程：分层原画、图像转 3D 与 PBR、重拓扑、绑骨与权重传递、布料与毛发、引擎组装及 60fps 实机质检，附精选工具与 MCP 清单。 |
+| [`game-level-art-pcg-workflow`](./skills/game-level-art-pcg-workflow/SKILL.md) | 游戏场景搭建与地编（Level Art / PCG）通用工作流：白盒到精模替换闭环、程序化地貌与建筑导入规范、PBR 材质与光照批量质检，附 UE / Unity / Blender P0 工具清单与协议避坑提醒。 |
 
 ## 已校验全局规则一览
 
@@ -54,4 +56,4 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 | [`global-rule-hongguo-drama-production.md`](./global-rules/global-rule-hongguo-drama-production.md) | 锁定仿真人对话剧 ≤10% 旁白红线、避开同质化禁区、先定全季剧本再开拍、严守 180° 空间轴线与首集小字人物简介。 |
 
 ---
-*最后同步校验时间：2026-12-28 12:52 UTC+8*
+*最后同步校验时间：2027-01-01 UTC+8*
