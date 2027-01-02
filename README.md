@@ -27,7 +27,7 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 ## 目录结构
 
 - `global-rules/` — 1 套跨 AI 通用全局规则模板
-- `skills/` — 10 个经过实战验证或严审筛选的跨 AI 通用 Skill 技能包
+- `skills/` — 11 个经过实战验证或严审筛选的跨 AI 通用 Skill 技能包
 
 ## 已校验全局规则一览
 
@@ -41,14 +41,15 @@ https://github.com/l20006958eo-blip/crooked-pixel-workflows-and-skills
 | :--- | :--- | :--- |
 | 1 | [`ai-3d-character-concept-to-engine`](./skills/ai-3d-character-concept-to-engine/SKILL.md) | `[UE5 / Unity / Cocos]` AI 3D 写实人物从原画到引擎实机全流程 |
 | 2 | [`game-level-art-pcg-workflow`](./skills/game-level-art-pcg-workflow/SKILL.md) | `[UE5 / Unity / Blender]` 游戏场景搭建与地编（Level Art / PCG）通用工作流 |
-| 3 | [`cocos-minigame-production-and-hit-ops`](./skills/cocos-minigame-production-and-hit-ops/SKILL.md) | `[Cocos]` 小游戏制作、IAA 变现与爆款运营 |
-| 4 | [`douyin-minisite-dev-and-viral-ops`](./skills/douyin-minisite-dev-and-viral-ops/SKILL.md) | `[H5 / WebGL]` 抖音小站 9:16 微游戏开发与爆款运营 |
-| 5 | [`commercial-2d-art-qa`](./skills/commercial-2d-art-qa/SKILL.md) | 先对标再定标，强制纯 2D 清晰剪影、留白 ≥40%、9:16 防遮挡安全区与十项视觉交付质检，杜绝油腻厚涂和拼贴感。 |
-| 6 | [`douyin-science-video-pipeline`](./skills/douyin-science-video-pipeline/SKILL.md) | 涵盖 9 大科普课题轮换、1.8s 强钩子 + 7s 二段反转、科学三门禁、9:16 与 4:3 双封面及视频↔小站自然导流闭环。 |
-| 7 | [`ai-short-drama-production`](./skills/ai-short-drama-production/SKILL.md) | 覆盖立项合规、全季定稿、180°空间轴线、首集人物简介、视觉锁定与十二项终审门禁，可直接发给任何人导入任意 AI 助手使用。 |
-| 8 | [`vertical-drama-180-axis-storyboarding`](./skills/vertical-drama-180-axis-storyboarding/SKILL.md) | 9:16 竖屏短剧工业化分镜标准：锁死空间平面轴线、10/28/62 景别节奏与防闭嘴/防多指/防乱码低返工提示词工程。 |
-| 9 | [`interactive-review-and-delivery-gate`](./skills/interactive-review-and-delivery-gate/SKILL.md) | 严格区分概念稿/隔离演示/正式实装/模拟测试/真机验证/线上生效六种状态，用真实成品和可核验证据杜绝假验收。 |
-| 10 | [`continuous-learning-and-asset-distillation`](./skills/continuous-learning-and-asset-distillation/SKILL.md) | 反应付式学习闭环：将行业调研与开源工具链强制转化为可复用脚本、模板、门禁与 Skill，并直接反哺下一轮成品。 |
+| 3 | [`blender-photoreal-game-assets-and-characters`](./skills/blender-photoreal-game-assets-and-characters/SKILL.md) | `[UE5 / Unity / Cocos]` `[Blender]` 用 Blender 与 AI Coding Agent 制作或原地升级写实级游戏场景道具、环境模块与人物资产：CC0 扫描 PBR、物理做旧、固定机位视觉自检闭环，以及分引擎烘焙导出。 |
+| 4 | [`cocos-minigame-production-and-hit-ops`](./skills/cocos-minigame-production-and-hit-ops/SKILL.md) | `[Cocos]` 小游戏制作、IAA 变现与爆款运营 |
+| 5 | [`douyin-minisite-dev-and-viral-ops`](./skills/douyin-minisite-dev-and-viral-ops/SKILL.md) | `[H5 / WebGL]` 抖音小站 9:16 微游戏开发与爆款运营 |
+| 6 | [`commercial-2d-art-qa`](./skills/commercial-2d-art-qa/SKILL.md) | 先对标再定标，强制纯 2D 清晰剪影、留白 ≥40%、9:16 防遮挡安全区与十项视觉交付质检，杜绝油腻厚涂和拼贴感。 |
+| 7 | [`douyin-science-video-pipeline`](./skills/douyin-science-video-pipeline/SKILL.md) | 涵盖 9 大科普课题轮换、1.8s 强钩子 + 7s 二段反转、科学三门禁、9:16 与 4:3 双封面及视频↔小站自然导流闭环。 |
+| 8 | [`ai-short-drama-production`](./skills/ai-short-drama-production/SKILL.md) | 覆盖立项合规、全季定稿、180°空间轴线、首集人物简介、视觉锁定与十二项终审门禁，可直接发给任何人导入任意 AI 助手使用。 |
+| 9 | [`vertical-drama-180-axis-storyboarding`](./skills/vertical-drama-180-axis-storyboarding/SKILL.md) | 9:16 竖屏短剧工业化分镜标准：锁死空间平面轴线、10/28/62 景别节奏与防闭嘴/防多指/防乱码低返工提示词工程。 |
+| 10 | [`interactive-review-and-delivery-gate`](./skills/interactive-review-and-delivery-gate/SKILL.md) | 严格区分概念稿/隔离演示/正式实装/模拟测试/真机验证/线上生效六种状态，用真实成品和可核验证据杜绝假验收。 |
+| 11 | [`continuous-learning-and-asset-distillation`](./skills/continuous-learning-and-asset-distillation/SKILL.md) | 反应付式学习闭环：将行业调研与开源工具链强制转化为可复用脚本、模板、门禁与 Skill，并直接反哺下一轮成品。 |
 
 ---
 *最后同步校验时间：2027-01-02 UTC+8*
